@@ -1,0 +1,9 @@
+.venv/
+.pip-cache/
+.uv-cache/
+.uvpkg/
+.tmp/
+__pycache__/
+*.pyc
+.streamlit.stdout.log
+.streamlit.stderr.log
